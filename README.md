@@ -4,7 +4,6 @@
 Live: [pricetrackify.com](https://pricetrackify.com) · Status: **version 1 complete** (December 2026)
 
 ![PriceTrackify demo: searching iPhone 18 Pro in Germany](pricetrackify_demo.gif)
-*(The demo shows an earlier design of the page.)*
 
 ## What it does
 
